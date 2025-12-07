@@ -1,29 +1,42 @@
-import React from "react";
-import Header from "./components/Header";
-import HeroSection from "./components/HeroSection";
-import ServicesSection from "./components/ServicesSection";
-import CoursesSection from "./components/CoursesSection";
-import CTASection from "./components/CTASection";
-import TestimonialsSection from "./components/TestimonialsSection";
-import Footer from "./components/Footer";
+// import React from "react";
+// import Header from "./components/Header";
+// import HeroSection from "./components/HeroSection";
+// import ServicesSection from "./components/ServicesSection";
+// import CoursesSection from "./components/CoursesSection";
+// import CTASection from "./components/CTASection";
+// import TestimonialsSection from "./components/TestimonialsSection";
+// import Footer from "./components/Footer";
 
-const App: React.FC = () => {
+// const App: React.FC = () => {
+//   return (
+//     <div className="font-sans">
+//       <Header />
+//       <HeroSection />
+//       <ServicesSection />
+//       <CoursesSection />
+//       <CTASection />
+//       <TestimonialsSection />
+//       <Footer />
+//     </div>
+//   );
+// };
+
+// export default App;
+import "./App.css";
+import Table from "./components/Table";
+// import SimpleTable from "./components/SimpleTable"; //
+
+function App() {
   return (
-    <div className="font-sans">
-      <Header />
-      <HeroSection />
-      <ServicesSection />
-      <CoursesSection />
-      <CTASection />
-      <TestimonialsSection />
-      <Footer />
+    <div className="App">
+      <h1>My Website</h1>
+      {/* <SimpleTable />  */}
+      <Table />
     </div>
   );
-};
+}
 
-export default App;
-
-// import React from "react";
+export default App; // import React from "react";
 
 // const App: React.FC = () => {
 //   return (
